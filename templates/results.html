@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+
+{% block title %}Analysis Results - Retail Sales Analysis{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h2>Sales Analysis Results</h2>
+        
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>Summary</h3>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="alert alert-info">
+                            <h4>Total Revenue</h4>
+                            <h5>₹{{ "%.2f"|format(results.total_revenue) }}</h5>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="alert alert-success">
+                            <h4>Most Sold Product</h4>
+                            <h5>{{ results.most_sold_product }}</h5>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="alert alert-warning">
+                            <h4>Average Order Value</h4>
+                            <h5>₹{{ "%.2f"|format(results.avg_order_value) }}</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h3>Revenue by Category</h3>
+                    </div>
+                    <div class="card-body">
+                        <img src="{{ url_for('static', filename='revenue_by_category.png') }}" class="img-fluid" alt="Revenue by Category">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h3>Top 5 Products by Revenue</h3>
+                    </div>
+                    <div class="card-body">
+                        <img src="{{ url_for('static', filename='top_5_products.png') }}" class="img-fluid" alt="Top 5 Products">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h3>Revenue by Product</h3>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Revenue</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for index, row in results.revenue_by_product.iterrows() %}
+                                <tr>
+                                    <td>{{ row['product'] }}</td>
+                                    <td>₹{{ "%.2f"|format(row['revenue']) }}</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h3>Revenue by Category (Table)</h3>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Category</th>
+                                    <th>Revenue</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for index, row in results.revenue_by_category.iterrows() %}
+                                <tr>
+                                    <td>{{ row['category'] }}</td>
+                                    <td>₹{{ "%.2f"|format(row['revenue']) }}</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center">
+            <a href="{{ url_for('index') }}" class="btn btn-primary">Back to Home</a>
+            <a href="{{ url_for('upload_file') }}" class="btn btn-secondary">Upload Another File</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

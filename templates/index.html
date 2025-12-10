@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <div class="jumbotron">
+            <h1 class="display-4">Retail Sales Data Analysis</h1>
+            <p class="lead">Analyze your retail sales data using Apache Spark</p>
+            <hr class="my-4">
+            <p>This application allows you to upload your own sales data in CSV format or analyze our sample dataset.</p>
+            <p>The analysis includes:</p>
+            <ul>
+                <li>Total revenue calculation</li>
+                <li>Revenue by product and category</li>
+                <li>Most sold product identification</li>
+                <li>Average order value</li>
+                <li>Top 5 highest selling products</li>
+                <li>Data visualizations</li>
+            </ul>
+            <a class="btn btn-primary btn-lg" href="{{ url_for('upload_file') }}" role="button">Upload Your Data</a>
+            <a class="btn btn-secondary btn-lg" href="{{ url_for('sample_analysis') }}" role="button">View Sample Analysis</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

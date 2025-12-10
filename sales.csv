@@ -1,0 +1,21 @@
+date,product,price,quantity,category
+2023-01-01,Apple iPhone,999.99,2,Electronics
+2023-01-01,Samsung TV,1299.99,1,Electronics
+2023-01-02,Jeans,49.99,3,Clothing
+2023-01-02,T-Shirt,19.99,5,Clothing
+2023-01-03,Harry Potter Book,14.99,10,Books
+2023-01-03,Python Cookbook,39.99,4,Books
+2023-01-04,Laptop,1499.99,1,Electronics
+2023-01-04,Mouse,29.99,8,Electronics
+2023-01-05,Running Shoes,89.99,2,Footwear
+2023-01-05,Sneakers,79.99,3,Footwear
+2023-01-06,Smart Watch,199.99,4,Electronics
+2023-01-06,Bluetooth Headphones,149.99,2,Electronics
+2023-01-07,Dress Shirt,39.99,6,Clothing
+2023-01-07,Jacket,129.99,1,Clothing
+2023-01-08,Science Fiction Novel,12.99,7,Books
+2023-01-08,Mystery Novel,11.99,9,Books
+2023-01-09,Gaming Console,399.99,2,Electronics
+2023-01-09,Video Game,59.99,5,Electronics
+2023-01-10,Sandals,34.99,4,Footwear
+2023-01-10,Boots,119.99,2,Footwear

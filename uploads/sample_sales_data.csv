@@ -1,0 +1,21 @@
+date,product,price,quantity,category
+15-01-2023,Laptop,1200,2,Electronics
+15-01-2023,Mouse,25,5,Electronics
+16-01-2023,Desk Chair,150,1,Furniture
+16-01-2023,Office Desk,300,1,Furniture
+17-01-2023,Coffee Maker,80,3,Appliances
+17-01-2023,Blender,50,2,Appliances
+18-01-2023,Novel,15,10,Books
+18-01-2023,Textbook,45,4,Books
+19-01-2023,Running Shoes,90,3,Footwear
+19-01-2023,Sandals,35,2,Footwear
+20-01-2023,Smartphone,800,1,Electronics
+20-01-2023,Phone Case,20,5,Accessories
+21-01-2023,Backpack,40,6,Accessories
+21-01-2023,Briefcase,75,2,Accessories
+22-01-2023,Table Lamp,30,4,Lighting
+22-01-2023,Ceiling Light,120,1,Lighting
+23-01-2023,Gaming Console,400,2,Electronics
+23-01-2023,Video Game,60,8,Entertainment
+24-01-2023,Movie Tickets,25,4,Entertainment
+24-01-2023,Popcorn,5000,20,Snacks
